@@ -1,12 +1,12 @@
 {
-  "version": "0.28.0",
+  "version": "0.28.1",
   "description": "Headless BBC Micro emulator servers: Model B, B+, B+ 128K, Model B with the ROM/RAM, ATPL Sidewise, Watford ROM/RAM and Integra-B boards, and the Master 128",
   "homepage": "https://github.com/rob-smallshire/beebium",
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rob-smallshire/beebium/releases/download/v0.28.0/beebium-server-0.28.0-windows-x64.zip",
-      "hash": "3659a55bc74e750d71b3dd5a7e31590178afb96dec460110a4aa3417180b59c0"
+      "url": "https://github.com/rob-smallshire/beebium/releases/download/v0.28.1/beebium-server-0.28.1-windows-x64.zip",
+      "hash": "57cd13a8bc2b3db627bc4b54ddecc9610fc7c4df4c492d59d2a5a47237abecf8"
     }
   },
   "bin": [
